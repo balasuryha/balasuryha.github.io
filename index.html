@@ -126,7 +126,7 @@
                         A real-time intelligent parking and urban events platform designed to optimize city parking. It aligns live event schedules with predictive models to help drivers efficiently plan around high-congestion areas.
                     </p>
                     <ul class="space-y-2 text-gray-400 text-xs list-disc pl-4 mb-6">
-                        <li>Engineered time-series forecasting pipelines using the <strong>Prophet Model</strong> to accurately predict future parking asset availability based on seasonal and event-driven trends.</li>
+                        <li>Engineered time-series forecasting pipelines using the <strong>Prophet Model</strong> to accurately predict future parking asset availability based on seasonal trends.</li>
                         <li>Implemented an event-driven, real-time alerting subsystem to notify users dynamically of shifting availability metrics.</li>
                     </ul>
                 </div>
@@ -209,9 +209,10 @@
                     <span class="px-3 py-1 text-xs font-semibold rounded-full bg-gray-800 text-gray-400 border border-gray-700">Oct 2025 - Apr 2026</span>
                 </div>
                 <ul class="space-y-2 text-gray-400 text-sm list-disc pl-4 leading-relaxed">
-                    <li>Designed an end-to-end RAG (Retrieval-Augmented Generation) chatbot to automate data archiving for tickets, leveraging vector embeddings and semantic search pipelines.</li>
-                    <li>Developed custom Model Context Protocol (MCP) servers to provide secure, standardized, and dynamic documentation access layers for LLMs.</li>
-                    <li>Researched and integrated Recursive Language Models (RLM) to effectively manage recursive sub-LLM execution chains, resolving context saturation issues.</li>
+                    <li>Designed an end-to-end RAG chatbot to automate ticket data archiving with vector embeddings and semantic search, cutting manual search time by 90%.</li>
+                    <li>Built custom Model Context Protocol (MCP) servers giving LLMs secure, standardized access to internal documentation, with real-time queries across 110 documents.</li>
+                    <li>Built the full-stack chatbot application (Python/React), with a back end supporting 200 requests per day.</li>
+                    <li>Researched and integrated Recursive Language Models (RLM) to manage nested LLM calls and work around context limits.</li>
                 </ul>
             </div>
 
@@ -221,14 +222,16 @@
                 <div class="absolute -left-[35px] top-1.5 w-4 h-4 rounded-full bg-gray-700 border-4 border-[#0B0F19]"></div>
                 <div class="flex flex-wrap items-start justify-between gap-2 mb-3">
                     <div>
-                        <h3 class="text-xl font-bold text-white">Software Engineer</h3>
+                        <h3 class="text-xl font-bold text-white">Associate (Software &amp; Data Engineer)</h3>
                         <p class="text-blue-400 font-medium">Cognizant <span class="text-gray-600">•</span> Chennai, India</p>
                     </div>
                     <span class="px-3 py-1 text-xs font-semibold rounded-full bg-gray-800 text-gray-400 border border-gray-700">Feb 2022 - Aug 2024</span>
                 </div>
                 <ul class="space-y-2 text-gray-400 text-sm list-disc pl-4 leading-relaxed">
-                    <li>Engineered and optimized high-performance REST APIs and deployed microservices scaling underlying system reactivity.</li>
-                    <li>Designed and deployed event-driven AWS Lambda functions driving down computational infrastructure costs via serverless architectures.</li>
+                    <li>Built Python and SQL ingestion pipelines for telemetry from 50 industrial sensors, storing data in AWS S3 and loading it into Amazon Redshift.</li>
+                    <li>Set up Apache Kafka data streams and Apache Spark jobs to filter and aggregate sensor data.</li>
+                    <li>Automated quality checks and meter data transfers to billing systems, contributing to 95% delivery reliability and 85% faster anomaly detection.</li>
+                    <li>Built and optimized REST APIs and microservices, and deployed event-driven AWS Lambda functions to reduce compute costs.</li>
                 </ul>
             </div>
 
@@ -244,8 +247,9 @@
                     <span class="px-3 py-1 text-xs font-semibold rounded-full bg-gray-800 text-gray-400 border border-gray-700">Sep 2019 - Jan 2022</span>
                 </div>
                 <ul class="space-y-2 text-gray-400 text-sm list-disc pl-4 leading-relaxed">
-                    <li>Enhanced Alexa's Automatic Speech Recognition (ASR) precision metrics by strategically evaluating natural dialogue sequences and structural data tagging.</li>
-                    <li>Produced highly curated, annotated gold-standard machine learning training datasets, directly iterating voice model prediction accuracy.</li>
+                    <li>Evaluated 500 Alexa dialogues per month, contributing to a 70% reduction in speech recognition error rate.</li>
+                    <li>Identified recognition errors and edge cases, making 10 recommendations adopted in model improvement cycles over 15 months.</li>
+                    <li>Improved annotation guidelines with ML engineering teams, reducing rework by 60% and improving annotator consistency by 80%.</li>
                 </ul>
             </div>
 
@@ -293,11 +297,15 @@
                     <div class="w-10 h-10 rounded-lg bg-purple-500/10 flex items-center justify-center text-purple-400 mb-4">
                         <i class="fa-solid fa-cloud" aria-hidden="true"></i>
                     </div>
-                    <h3 class="text-lg font-semibold text-white mb-3">Cloud & Architecture</h3>
+                    <h3 class="text-lg font-semibold text-white mb-3">Cloud & Data</h3>
                     <div class="flex flex-wrap gap-2">
                         <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">AWS Lambda</span>
                         <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">AWS S3</span>
                         <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">AWS EC2</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Amazon Redshift</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Amazon Athena</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Apache Kafka</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Apache Spark</span>
                         <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Spring Boot</span>
                         <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Microservices</span>
                     </div>
@@ -349,7 +357,7 @@
                         </div>
                         <div class="flex justify-between text-sm">
                             <span class="text-white font-medium">French</span>
-                            <span class="text-gray-400">Advanced Intermediate</span>
+                            <span class="text-gray-400">C1 (Advanced)</span>
                         </div>
                         <div class="flex justify-between text-sm">
                             <span class="text-white font-medium">Tamil</span>
