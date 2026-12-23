@@ -4,29 +4,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Balasuryha Lavakumar | AI & Software Engineer</title>
+    <meta name="description" content="Balasuryha Lavakumar, AI &amp; Software Engineer in Paris. RAG, MCP servers, LLM agents, Python, Java and AWS.">
+    <link rel="canonical" href="https://balasuryha.github.io/">
+    <meta name="theme-color" content="#0B0F19">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <!-- Social preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://balasuryha.github.io/">
+    <meta property="og:title" content="Balasuryha Lavakumar | AI &amp; Software Engineer">
+    <meta property="og:description" content="AI &amp; Software Engineer in Paris. RAG, MCP servers, LLM agents, Python, Java and AWS.">
+    <meta property="og:image" content="https://balasuryha.github.io/profile.jpg">
+    <meta name="twitter:card" content="summary">
+
+    <!-- Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         body { font-family: 'Inter', sans-serif; }
+        html { scroll-padding-top: 4rem; } /* height of the fixed nav */
+        a:focus-visible, button:focus-visible { outline: 2px solid #22d3ee; outline-offset: 3px; border-radius: 4px; }
+        [data-nav][aria-current] { color: #22d3ee; }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto !important; }
+            *, *::before, *::after { animation: none !important; transition: none !important; }
+        }
     </style>
 </head>
 <body class="bg-[#0B0F19] text-gray-200 antialiased selection:bg-cyan-500 selection:text-black">
 
+    <a href="#projects" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2 focus:bg-gray-900 focus:text-white">Skip to projects</a>
+
     <!-- NAVIGATION -->
-    <nav class="fixed top-0 left-0 right-0 z-50 bg-[#0B0F19]/80 backdrop-blur-md border-b border-gray-800">
+    <nav aria-label="Main" class="fixed top-0 left-0 right-0 z-50 bg-[#0B0F19]/95 backdrop-blur-md border-b border-gray-800">
         <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
-            <a href="#" class="text-xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+            <a href="#about" class="text-xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
                 BL.dev
             </a>
-            <div class="flex space-x-6 text-sm font-medium text-gray-400">
-                <a href="#about" class="hover:text-cyan-400 transition">About</a>
-                <a href="#skills" class="hover:text-cyan-400 transition">Skills</a>
-                <a href="#projects" class="hover:text-cyan-400 transition">Projects</a>
-                <a href="#experience" class="hover:text-cyan-400 transition">Experience</a>
-                <a href="#education" class="hover:text-cyan-400 transition">Education</a>
+            <div class="hidden md:flex space-x-6 text-sm font-medium text-gray-400">
+                <a data-nav href="#projects" class="hover:text-cyan-400 transition">Projects</a>
+                <a data-nav href="#experience" class="hover:text-cyan-400 transition">Experience</a>
+                <a data-nav href="#skills" class="hover:text-cyan-400 transition">Skills</a>
+                <a data-nav href="#education" class="hover:text-cyan-400 transition">Education</a>
+                <a data-nav href="#contact" class="hover:text-cyan-400 transition">Contact</a>
             </div>
+            <button id="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden flex items-center gap-2 h-11 px-3 text-sm font-medium text-gray-300">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i> Menu
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden border-t border-gray-800 py-2 font-medium text-gray-300">
+            <a data-nav href="#projects" class="block px-4 py-3 hover:text-cyan-400 transition">Projects</a>
+            <a data-nav href="#experience" class="block px-4 py-3 hover:text-cyan-400 transition">Experience</a>
+            <a data-nav href="#skills" class="block px-4 py-3 hover:text-cyan-400 transition">Skills</a>
+            <a data-nav href="#education" class="block px-4 py-3 hover:text-cyan-400 transition">Education</a>
+            <a data-nav href="#contact" class="block px-4 py-3 hover:text-cyan-400 transition">Contact</a>
         </div>
     </nav>
 
@@ -48,98 +84,44 @@
             
             <!-- CTAs & Socials -->
             <div class="flex flex-wrap items-center gap-4 pt-2">
-                <a href="mailto:balasuryha@gmail.com" class="px-5 py-2.5 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-black font-semibold rounded-lg shadow-lg shadow-cyan-500/10 transition flex items-center gap-2">
-                    <i class="fa-solid fa-envelope"></i> Contact Me
+                <a href="#projects" class="px-5 py-2.5 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-black font-semibold rounded-lg shadow-lg shadow-cyan-500/10 transition">
+                    View Projects
                 </a>
-                <a href="https://linkedin.com/in/balasuryha" target="_blank" class="px-5 py-2.5 bg-gray-800 hover:bg-gray-700 text-white rounded-lg transition flex items-center gap-2 border border-gray-700">
-                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                <a href="#contact" class="px-5 py-2.5 bg-gray-800 hover:bg-gray-700 text-white rounded-lg transition flex items-center gap-2 border border-gray-700">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact Me
                 </a>
-                <div class="text-sm text-gray-500 flex items-center gap-2 ml-2">
-                    <i class="fa-solid fa-location-dot text-cyan-500"></i> Paris, France
+                <a href="https://linkedin.com/in/balasuryha" target="_blank" rel="noopener" class="px-5 py-2.5 bg-gray-800 hover:bg-gray-700 text-white rounded-lg transition flex items-center gap-2 border border-gray-700">
+                    <i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn
+                </a>
+                <a href="https://github.com/balasuryha" target="_blank" rel="noopener" class="px-5 py-2.5 bg-gray-800 hover:bg-gray-700 text-white rounded-lg transition flex items-center gap-2 border border-gray-700">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                </a>
+                <div class="text-sm text-gray-400 flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot text-cyan-500" aria-hidden="true"></i> Paris, France
                 </div>
             </div>
         </div>
         
-        <!-- Profile Image Placeholder -->
+        <!-- Profile Image -->
         <div class="flex justify-center md:justify-end">
             <div class="relative group">
                 <div class="absolute -inset-1 rounded-full bg-gradient-to-r from-cyan-500 to-blue-500 opacity-40 blur-md group-hover:opacity-70 transition"></div>
-                <!-- Replace 'profile.jpg' with your actual image path when uploading -->
                 <img src="profile.jpg" alt="Balasuryha Lavakumar" class="relative w-48 h-48 md:w-56 md:h-56 rounded-full object-cover border-2 border-gray-800 bg-gray-900">
             </div>
         </div>
     </header>
 
-    <!-- SKILLS SECTION -->
-    <section id="skills" class="py-16 bg-[#0E1424] border-y border-gray-800/50 px-4">
-        <div class="max-w-5xl mx-auto">
-            <h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-2">
-                <span class="text-cyan-400">//</span> Technical Core
-            </h2>
-            <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
-                <!-- AI & LLM Stack -->
-                <div class="p-5 rounded-xl bg-[#131B30] border border-gray-800">
-                    <div class="w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-400 mb-4">
-                        <i class="fa-solid fa-brain"></i>
-                    </div>
-                    <h3 class="text-lg font-semibold text-white mb-3">AI & Agentic Systems</h3>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">LangGraph</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">LangChain</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">MCP</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">RAG / RLM</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Vector Databases</span>
-                    </div>
-                </div>
-
-                <!-- Software Engineering -->
-                <div class="p-5 rounded-xl bg-[#131B30] border border-gray-800">
-                    <div class="w-10 h-10 rounded-lg bg-blue-500/10 flex items-center justify-center text-blue-400 mb-4">
-                        <i class="fa-solid fa-code"></i>
-                    </div>
-                    <h3 class="text-lg font-semibold text-white mb-3">Languages</h3>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Python</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Java</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">JavaScript</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">SQL</span>
-                    </div>
-                </div>
-
-                <!-- Backend & Cloud -->
-                <div class="p-5 rounded-xl bg-[#131B30] border border-gray-800 sm:col-span-2 md:col-span-1">
-                    <div class="w-10 h-10 rounded-lg bg-purple-500/10 flex items-center justify-center text-purple-400 mb-4">
-                        <i class="fa-solid fa-cloud"></i>
-                    </div>
-                    <h3 class="text-lg font-semibold text-white mb-3">Cloud & Architecture</h3>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">AWS Lambda</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">AWS S3</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">AWS EC2</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Spring Boot</span>
-                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Microservices</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- PROJECTS SECTION -->
     <section id="projects" class="py-16 bg-[#0B0F19] px-4 max-w-5xl mx-auto">
         <h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-2">
-            <span class="text-cyan-400">//</span> Featured Projects
+            <span class="text-cyan-400">//</span> Projects
         </h2>
         
-        <div class="grid md:grid-cols-2 gap-6">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             <!-- PROJECT 1: PARKWISE -->
             <div class="p-6 rounded-xl bg-[#131B30] border border-gray-800 flex flex-col justify-between hover:border-cyan-500/50 transition duration-300">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <h3 class="text-xl font-bold text-white tracking-tight">ParkWise Application</h3>
-                        <a href="https://github.com/balasuryha/ParkWise" target="_blank" class="text-gray-400 hover:text-cyan-400 transition text-xl">
-                            <i class="fa-brands fa-github"></i>
-                        </a>
-                    </div>
+                <div class="flex-1">
+                    <h3 class="text-xl font-bold text-white tracking-tight mb-4">ParkWise Application</h3>
                     <p class="text-gray-400 text-sm leading-relaxed mb-4">
                         A real-time intelligent parking and urban events platform designed to optimize city parking. It aligns live event schedules with predictive models to help drivers efficiently plan around high-congestion areas.
                     </p>
@@ -154,12 +136,55 @@
                     <span class="px-2.5 py-1 text-[11px] font-semibold rounded-md bg-purple-500/10 text-purple-400 border border-purple-500/20">Time-Series AI</span>
                     <span class="px-2.5 py-1 text-[11px] font-semibold rounded-md bg-gray-800 text-gray-300">Real-Time Alerts</span>
                 </div>
+                <a href="https://github.com/balasuryha/ParkWise" target="_blank" rel="noopener" aria-label="View ParkWise code on GitHub" class="mt-6 self-start px-4 py-2.5 text-sm font-medium text-white bg-gray-800 hover:bg-gray-700 border border-gray-700 rounded-lg transition flex items-center gap-2">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i> View code
+                </a>
             </div>
 
-            <!-- Placeholder for your next project card (e.g., Agentic Extraction or an MCP project) -->
-            <div class="p-6 rounded-xl bg-[#131B30]/40 border border-gray-800 border-dashed flex flex-col items-center justify-center text-center text-gray-500 min-h-[250px]">
-                <i class="fa-solid fa-plus text-2xl mb-2"></i>
-                <p class="text-sm">Adding next AI/Agent architecture project...</p>
+            <!-- PROJECT 2: RLM AGENT -->
+            <div class="p-6 rounded-xl bg-[#131B30] border border-gray-800 flex flex-col justify-between hover:border-cyan-500/50 transition duration-300">
+                <div class="flex-1">
+                    <h3 class="text-xl font-bold text-white tracking-tight mb-4">Recursive Document Agent</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        An LLM agent that answers questions about long PDF reports by writing and running its own search code, instead of loading the whole document into its context.
+                    </p>
+                    <ul class="space-y-2 text-gray-400 text-xs list-disc pl-4 mb-6">
+                        <li>Built a <strong>LangGraph</strong> loop that retries until the answer reaches a confidence threshold or a five-step limit.</li>
+                        <li>Runs model-written Python through <strong>RestrictedPython</strong>, with truncated results to keep the context small.</li>
+                    </ul>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-2.5 py-1 text-[11px] font-semibold rounded-md bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">Python</span>
+                    <span class="px-2.5 py-1 text-[11px] font-semibold rounded-md bg-blue-500/10 text-blue-400 border border-blue-500/20">LangGraph</span>
+                    <span class="px-2.5 py-1 text-[11px] font-semibold rounded-md bg-purple-500/10 text-purple-400 border border-purple-500/20">RLM</span>
+                    <span class="px-2.5 py-1 text-[11px] font-semibold rounded-md bg-gray-800 text-gray-300">RestrictedPython</span>
+                </div>
+                <a href="https://github.com/balasuryha/rlm_env" target="_blank" rel="noopener" aria-label="View Recursive Document Agent code on GitHub" class="mt-6 self-start px-4 py-2.5 text-sm font-medium text-white bg-gray-800 hover:bg-gray-700 border border-gray-700 rounded-lg transition flex items-center gap-2">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i> View code
+                </a>
+            </div>
+
+            <!-- PROJECT 3: PARIS TRANSIT -->
+            <div class="p-6 rounded-xl bg-[#131B30] border border-gray-800 flex flex-col justify-between hover:border-cyan-500/50 transition duration-300">
+                <div class="flex-1">
+                    <h3 class="text-xl font-bold text-white tracking-tight mb-4">Paris Transit Data Pipeline</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        A pipeline that turns Île-de-France public transport schedules into data you can query with SQL on AWS.
+                    </p>
+                    <ul class="space-y-2 text-gray-400 text-xs list-disc pl-4 mb-6">
+                        <li>Validates the open GTFS feed, then converts stop times to compressed <strong>Parquet</strong> in chunks.</li>
+                        <li>Uploads versioned data to <strong>Amazon S3</strong> and analyses stops, routes and daily trips with <strong>Athena</strong>.</li>
+                    </ul>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-2.5 py-1 text-[11px] font-semibold rounded-md bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">Python</span>
+                    <span class="px-2.5 py-1 text-[11px] font-semibold rounded-md bg-blue-500/10 text-blue-400 border border-blue-500/20">Amazon S3</span>
+                    <span class="px-2.5 py-1 text-[11px] font-semibold rounded-md bg-purple-500/10 text-purple-400 border border-purple-500/20">Athena SQL</span>
+                    <span class="px-2.5 py-1 text-[11px] font-semibold rounded-md bg-gray-800 text-gray-300">Parquet</span>
+                </div>
+                <a href="https://github.com/balasuryha/paris-transit-pipeline" target="_blank" rel="noopener" aria-label="View Paris Transit Data Pipeline code on GitHub" class="mt-6 self-start px-4 py-2.5 text-sm font-medium text-white bg-gray-800 hover:bg-gray-700 border border-gray-700 rounded-lg transition flex items-center gap-2">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i> View code
+                </a>
             </div>
         </div>
     </section>
@@ -167,7 +192,7 @@
     <!-- PROFESSIONAL EXPERIENCE SECTION -->
     <section id="experience" class="py-20 px-4 max-w-5xl mx-auto">
         <h2 class="text-2xl font-bold text-white mb-12 flex items-center gap-2">
-            <span class="text-cyan-400">//</span> Engineering Impact
+            <span class="text-cyan-400">//</span> Experience
         </h2>
         
         <div class="space-y-12 border-l-2 border-gray-800 pl-6 ml-4 relative">
@@ -227,9 +252,63 @@
         </div>
     </section>
 
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="py-16 bg-[#0E1424] border-y border-gray-800/50 px-4">
+        <div class="max-w-[62rem] mx-auto">
+            <h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-2">
+                <span class="text-cyan-400">//</span> Skills
+            </h2>
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <!-- AI & LLM Stack -->
+                <div class="p-5 rounded-xl bg-[#131B30] border border-gray-800">
+                    <div class="w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-400 mb-4">
+                        <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-white mb-3">AI & Agentic Systems</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">LangGraph</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">LangChain</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">MCP</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">RAG / RLM</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Vector Databases</span>
+                    </div>
+                </div>
+
+                <!-- Software Engineering -->
+                <div class="p-5 rounded-xl bg-[#131B30] border border-gray-800">
+                    <div class="w-10 h-10 rounded-lg bg-blue-500/10 flex items-center justify-center text-blue-400 mb-4">
+                        <i class="fa-solid fa-code" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-white mb-3">Languages</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Python</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Java</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">JavaScript</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">SQL</span>
+                    </div>
+                </div>
+
+                <!-- Backend & Cloud -->
+                <div class="p-5 rounded-xl bg-[#131B30] border border-gray-800 sm:col-span-2 md:col-span-1">
+                    <div class="w-10 h-10 rounded-lg bg-purple-500/10 flex items-center justify-center text-purple-400 mb-4">
+                        <i class="fa-solid fa-cloud" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-white mb-3">Cloud & Architecture</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">AWS Lambda</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">AWS S3</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">AWS EC2</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Spring Boot</span>
+                        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-800 text-gray-300">Microservices</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- EDUCATION SECTION -->
-    <section id="education" class="py-16 bg-[#0E1424] border-t border-gray-800/50 px-4">
-        <div class="max-w-5xl mx-auto">
+    <section id="education" class="py-16 px-4">
+        <div class="max-w-[62rem] mx-auto">
             <h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-2">
                 <span class="text-cyan-400">//</span> Education & Languages
             </h2>
@@ -237,13 +316,13 @@
                 <!-- Degree card -->
                 <div class="md:col-span-2 p-6 rounded-xl bg-[#131B30] border border-gray-800 flex gap-4 items-start">
                     <div class="w-12 h-12 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-400 shrink-0 text-xl">
-                        <i class="fa-solid fa-graduation-cap"></i>
+                        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
                     </div>
                     <div>
                         <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Master of Science (BAC+5)</span>
                         <h3 class="text-xl font-bold text-white mt-1">EPITA (École pour l'Informatique et les Techniques Avancées)</h3>
                         <p class="text-sm text-gray-400 mt-1">Computer Science & Software Engineering</p>
-                        <p class="text-xs text-gray-500 mt-2"><i class="fa-solid fa-location-dot"></i> Paris, France</p>
+                        <p class="text-xs text-gray-400 mt-2"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Paris, France</p>
                     </div>
                 </div>
 
@@ -261,7 +340,7 @@
                         </div>
                         <div class="flex justify-between text-sm">
                             <span class="text-white font-medium">Tamil</span>
-                            <span class="text-gray-500">Native</span>
+                            <span class="text-gray-400">Native</span>
                         </div>
                     </div>
                 </div>
@@ -269,10 +348,76 @@
         </div>
     </section>
 
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-16 bg-[#0E1424] border-t border-gray-800/50 px-4">
+        <div class="max-w-[62rem] mx-auto">
+            <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-2">
+                <span class="text-cyan-400">//</span> Contact
+            </h2>
+            <p class="text-gray-400 mb-6">Hiring for an AI or software engineering role? Email is the best way to reach me.</p>
+            <div class="flex flex-wrap items-center gap-4">
+                <a href="mailto:balasuryha@gmail.com" class="px-5 py-2.5 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-black font-semibold rounded-lg transition flex items-center gap-2">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i> balasuryha@gmail.com
+                </a>
+                <button id="copy-email" type="button" class="px-5 py-2.5 bg-gray-800 hover:bg-gray-700 text-white rounded-lg transition flex items-center gap-2 border border-gray-700">
+                    <i class="fa-regular fa-copy" aria-hidden="true"></i> <span aria-live="polite">Copy email</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
     <!-- FOOTER -->
-    <footer class="py-8 text-center text-xs text-gray-600 border-t border-gray-900">
+    <footer class="py-8 text-center text-xs text-gray-400 border-t border-gray-900">
         <p>© 2026 Balasuryha Lavakumar. Hosted completely on GitHub Pages.</p>
     </footer>
 
+    <script>
+        // Mobile menu
+        const menuButton = document.getElementById('menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        function setMenu(open) {
+            mobileMenu.classList.toggle('hidden', !open);
+            menuButton.setAttribute('aria-expanded', open);
+        }
+        menuButton.addEventListener('click', () => setMenu(mobileMenu.classList.contains('hidden')));
+        mobileMenu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+                setMenu(false);
+                menuButton.focus();
+            }
+        });
+
+        // Highlight the section being read
+        const navLinks = document.querySelectorAll('[data-nav]');
+        const sections = document.querySelectorAll('section[id]');
+        function updateNav() {
+            const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+            let current = '';
+            sections.forEach((section) => {
+                if (atBottom || section.getBoundingClientRect().top <= window.innerHeight * 0.35) current = section.id;
+            });
+            navLinks.forEach((link) => {
+                if (link.hash === '#' + current) link.setAttribute('aria-current', 'true');
+                else link.removeAttribute('aria-current');
+            });
+        }
+        window.addEventListener('scroll', updateNav, { passive: true });
+        window.addEventListener('resize', updateNav);
+        updateNav();
+
+        // Copy email
+        const copyButton = document.getElementById('copy-email');
+        copyButton.addEventListener('click', async () => {
+            const label = copyButton.querySelector('span');
+            try {
+                await navigator.clipboard.writeText('balasuryha@gmail.com');
+                label.textContent = 'Copied!';
+            } catch {
+                label.textContent = 'Copy failed';
+            }
+            setTimeout(() => { label.textContent = 'Copy email'; }, 2000);
+        });
+    </script>
 </body>
 </html>
